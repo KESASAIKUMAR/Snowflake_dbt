@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: source_raw
+    database: nyc_taxi_data
+    schema: nyc_taxi_data_raw
+    tables:
+      - name: taxi_raw
